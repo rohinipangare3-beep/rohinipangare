@@ -1,2 +1,31 @@
-# rohinipangare
-Computer Engineering diploma student with a passion for Android application development. I enjoy building mobile applications using Java and Android Studio while improving my programming and problem-solving skills. This GitHub profile showcases my Android projects and my learning journey as I continue to grow as a developer.
+Hi, I'm Rohini Pangare 👋
+
+👩‍💻 About Me
+
+I am a Diploma student in Computer Engineering with an interest in Android application development. I enjoy creating Android apps using Java and Android Studio and continuously improving my programming and problem-solving skills.
+
+🛠️ Skills
+
+- Java
+- Android Studio
+- XML
+- PHP
+- MySQL
+- Git & GitHub
+
+📱 Projects
+
+- Placement Master (Android Application)
+- More Android projects coming soon.
+
+🎯 Currently Learning
+
+- Android App Development
+- Java Programming
+- Git & GitHub
+
+📫 Connect With Me
+
+- GitHub: https://github.com/YourGitHubUsername
+
+⭐ Thank you for visiting my profile!
