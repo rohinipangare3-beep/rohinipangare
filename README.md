@@ -26,6 +26,6 @@ I am a Diploma student in Computer Engineering with an interest in Android appli
 
 📫 Connect With Me
 
-- GitHub: https://github.com/YourGitHubUsername
+- GitHub: https://github.com/rohinipangare3-beep
 
 ⭐ Thank you for visiting my profile!
